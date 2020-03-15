@@ -77,3 +77,7 @@ Interactive application and game developers need access to productive tools for 
 ### SWF File Format Specification
 
 [https://www.adobe.com/content/dam/acom/en/devnet/pdf/swf-file-format-spec.pdf](https://www.adobe.com/content/dam/acom/en/devnet/pdf/swf-file-format-spec.pdf)
+
+### ActionScript Virtual Machine 2 Overview
+
+[https://www.adobe.com/content/dam/acom/en/devnet/pdf/avm2overview.pdf](https://www.adobe.com/content/dam/acom/en/devnet/pdf/avm2overview.pdf)
